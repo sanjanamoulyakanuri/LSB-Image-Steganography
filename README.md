@@ -78,7 +78,7 @@ cd lsb-image-steganography
 ### 2. Compile the Code
 
 ```bash
-gcc main.c encode.c decode.c -o stego
+gcc *.c -o stego
 ```
 
 This produces an executable named `stego` (on Windows it will be `stego.exe`).
@@ -188,7 +188,7 @@ cat my_recovered.txt
 
 ## 👤 Author
 
-**Kishore**
+**Sanjana Moulya Kanuri**
 Date: January 2026
 
 ---
